@@ -1,0 +1,32 @@
+/* div {
+    height: 100px;
+    width: 100px;
+    background-color: pink;
+    border-radius: 50%;
+} */
+
+
+* {
+    padding: 0;
+    margin: 0;
+    color: rgb(177, 65, 65);
+}
+
+#navbar {
+    height: 60px;
+    background-color: #0f1111;
+}
+
+button {
+    background-color: rgb(195, 195, 89);
+}
+
+#logo {
+    color: pink;
+    font-size: 25px;
+}
+
+a {
+    margin-right: 200px;
+    
+}

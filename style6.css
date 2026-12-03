@@ -1,0 +1,13 @@
+div {
+    background-color: rgba(255, 0, 0, 0.5);
+}
+button{
+    display: block;
+}
+div {
+    width: 100px;
+    height: 100px;
+    margin: 25px;
+    padding: 25px;
+    display: inline-block;
+}
