@@ -1,0 +1,32 @@
+INTRODUCTION TO WEB TECHNOLOGIES – PRACTICAL 1
+Name: Yash Raj
+Roll No.: 2610990035
+Group: Group-14
+
+TITLE: Client–Server Architecture
+
+AIM:
+Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+DESCRIPTION:
+Explains browser-to-server communication with a request/response illustration and instructions for inspecting real network traffic.
+
+CONCEPT USED:
+Client, server, HTTP, request/response, methods, status codes and Network panel
+
+TOOLS:
+Browser with Developer Tools; VS Code or another text editor
+
+HOW TO USE:
+1. Open any website in Chrome or Firefox. 2. Press F12 and select Network. 3. Reload the page. 4. Select a request and inspect Headers, Payload and Response. 5. Compare its method and status code with the examples on this page.
+
+OUTPUT:
+A client/server flow diagram and HTTP request/response example appear. The browser Network panel shows actual requests and response status codes.
+
+FILES:
+- practical_1.html : webpage structure and content
+- style.css : external stylesheet linked from the HTML file
+- practical_1.txt : practical documentation
+
+NOTE:
+Open the HTML file in a modern browser. The CSS is stored externally in style.css. Some practicals use online image URLs or the Bootstrap CDN and therefore need an internet connection. For Practical 5 and Practical 21, optional media files are described above. For GitHub Pages, rename/copy the practical HTML file to index.html in the deployment repository.

@@ -1,0 +1,32 @@
+INTRODUCTION TO WEB TECHNOLOGIES – PRACTICAL 17
+Name: Yash Raj
+Roll No.: 2610990035
+Group: Group-14
+
+TITLE: CSS Motion and Animation
+
+AIM:
+Apply CSS transforms, transitions, and keyframe animations to images, buttons, cards, and interface elements.
+
+DESCRIPTION:
+Demonstrates hover transforms, smooth transitions and a keyframe animation.
+
+CONCEPT USED:
+Transform, transition, animation and @keyframes
+
+TOOLS:
+Browser with Developer Tools; VS Code or another text editor
+
+HOW TO USE:
+1. Open the practical HTML file in a web browser. 2. Explore each section and interact with links, controls or responsive elements. 3. Resize the browser to check layout behaviour. 4. Right-click and choose Inspect (or press F12) to examine the HTML and external CSS.
+
+OUTPUT:
+A styled css motion and animation webpage is displayed in the browser, demonstrating the listed HTML/CSS concepts.
+
+FILES:
+- practical_17.html : webpage structure and content
+- style.css : external stylesheet linked from the HTML file
+- practical_17.txt : practical documentation
+
+NOTE:
+Open the HTML file in a modern browser. The CSS is stored externally in style.css. Some practicals use online image URLs or the Bootstrap CDN and therefore need an internet connection. For Practical 5 and Practical 21, optional media files are described above. For GitHub Pages, rename/copy the practical HTML file to index.html in the deployment repository.

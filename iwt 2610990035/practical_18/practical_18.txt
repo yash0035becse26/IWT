@@ -1,0 +1,32 @@
+INTRODUCTION TO WEB TECHNOLOGIES – PRACTICAL 18
+Name: Yash Raj
+Roll No.: 2610990035
+Group: Group-14
+
+TITLE: Bootstrap Grid Layout
+
+AIM:
+Develop a web page layout using the Bootstrap Grid System and utility classes.
+
+DESCRIPTION:
+Uses Bootstrap's responsive grid and spacing utilities with a local CSS fallback.
+
+CONCEPT USED:
+Bootstrap containers, rows, columns and utility classes
+
+TOOLS:
+VS Code, browser and internet connection for Bootstrap CDN
+
+HOW TO USE:
+1. Open the HTML file with an internet connection to load Bootstrap. 2. Resize the browser to observe responsive columns. 3. Inspect the container, row and column classes.
+
+OUTPUT:
+A responsive Bootstrap-style grid displays columns that stack on narrow screens and align in rows on wider screens.
+
+FILES:
+- practical_18.html : webpage structure and content
+- style.css : external stylesheet linked from the HTML file
+- practical_18.txt : practical documentation
+
+NOTE:
+Open the HTML file in a modern browser. The CSS is stored externally in style.css. Some practicals use online image URLs or the Bootstrap CDN and therefore need an internet connection. For Practical 5 and Practical 21, optional media files are described above. For GitHub Pages, rename/copy the practical HTML file to index.html in the deployment repository.

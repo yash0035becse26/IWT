@@ -1,0 +1,32 @@
+INTRODUCTION TO WEB TECHNOLOGIES – PRACTICAL 5
+Name: Yash Raj
+Roll No.: 2610990035
+Group: Group-14
+
+TITLE: College Annual Fest
+
+AIM:
+Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+DESCRIPTION:
+Displays fest details, image gallery and HTML5 audio/video players. Add local media files to enable playback.
+
+CONCEPT USED:
+HTML image, audio and video elements
+
+TOOLS:
+VS Code, browser, and optional local music.mp3/event.mp4 media files
+
+HOW TO USE:
+1. Open the HTML file in a browser. 2. View the gallery. 3. To test audio, add a file named music.mp3 to this folder. 4. To test video, add event.mp4 to this folder. 5. Use the player controls.
+
+OUTPUT:
+The event page shows event information, gallery images and audio/video controls. Audio/video playback works when the named local media files are supplied.
+
+FILES:
+- practical_5.html : webpage structure and content
+- style.css : external stylesheet linked from the HTML file
+- practical_5.txt : practical documentation
+
+NOTE:
+Open the HTML file in a modern browser. The CSS is stored externally in style.css. Some practicals use online image URLs or the Bootstrap CDN and therefore need an internet connection. For Practical 5 and Practical 21, optional media files are described above. For GitHub Pages, rename/copy the practical HTML file to index.html in the deployment repository.

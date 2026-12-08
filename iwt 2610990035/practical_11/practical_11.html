@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Demonstrates inline and internal CSS examples while the main page styling is provided by external style.css.">
+  <meta name="author" content="Yash Raj">
+  <title>CSS Styling Demonstration | Practical 11</title>
+  <link rel="stylesheet" href="style.css">
+  <style>.internal-demo h2{letter-spacing:1px}.internal-demo p{color:#555}</style>
+
+</head>
+<body>
+<header><h1>CSS Styling Demonstration</h1><p>Introduction to Web Technologies · Practical 11</p></header><main><section class="panel"><h2>External CSS</h2><p>This paragraph is styled by the linked style.css file.</p><p class="highlight">A class selector styles this highlighted text.</p><p id="special">An ID selector styles this unique note.</p><p style="border-left:4px solid #d97706;padding:10px">Inline CSS example using the style attribute.</p></section><section class="panel internal-demo"><h2>Internal CSS example</h2><p>This section is also targeted by a small style block in the HTML head.</p></section></main>
+<footer><p>Yash Raj · Roll No. 2610990035 · Group-14 · Practical 11</p></footer>
+</body>
+</html>

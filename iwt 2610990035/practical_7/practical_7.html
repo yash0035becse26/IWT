@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Adds browser-native validation constraints to a student registration form.">
+  <meta name="author" content="Yash Raj">
+  <title>Validated Registration Form | Practical 7</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+<header><h1>Validated Registration Form</h1><p>Introduction to Web Technologies · Practical 7</p></header><main><form class="panel"><label for="name">Full name</label><input id="name" required pattern="[A-Za-z ]{3,30}" minlength="3" maxlength="30" title="Enter 3–30 letters and spaces"><label for="email">Email</label><input id="email" type="email" required maxlength="50"><label for="phone">10-digit mobile number</label><input id="phone" type="tel" pattern="[0-9]{10}" required title="Enter exactly 10 digits"><label for="pass">Password (8–20 characters)</label><input id="pass" type="password" minlength="8" maxlength="20" required><label for="age">Age (16–30)</label><input id="age" type="number" min="16" max="30" required><label for="marks">Class 12 percentage</label><input id="marks" type="number" min="0" max="100" step=".01" required><label for="course">Course</label><select id="course" required><option value="">Choose</option><option>CSE</option><option>IT</option></select><label for="address">Address (10–200 characters)</label><textarea id="address" minlength="10" maxlength="200" required></textarea><button>Validate and Register</button><button type="reset" class="secondary">Reset</button></form></main>
+<footer><p>Yash Raj · Roll No. 2610990035 · Group-14 · Practical 7</p></footer>
+</body>
+</html>

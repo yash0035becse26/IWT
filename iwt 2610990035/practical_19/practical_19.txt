@@ -1,0 +1,32 @@
+INTRODUCTION TO WEB TECHNOLOGIES – PRACTICAL 19
+Name: Yash Raj
+Roll No.: 2610990035
+Group: Group-14
+
+TITLE: Bootstrap Student Portal
+
+AIM:
+Build a student portal using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+DESCRIPTION:
+Builds a student dashboard using Bootstrap components and responsive layout.
+
+CONCEPT USED:
+Bootstrap navbar, forms, buttons, cards and grid
+
+TOOLS:
+VS Code, browser and internet connection for Bootstrap CDN
+
+HOW TO USE:
+1. Open the HTML file with an internet connection. 2. Resize the browser. 3. Explore the navigation, cards and form. 4. Submit the form to test browser validation.
+
+OUTPUT:
+A student portal displays responsive navigation, summary cards, courses and a contact form.
+
+FILES:
+- practical_19.html : webpage structure and content
+- style.css : external stylesheet linked from the HTML file
+- practical_19.txt : practical documentation
+
+NOTE:
+Open the HTML file in a modern browser. The CSS is stored externally in style.css. Some practicals use online image URLs or the Bootstrap CDN and therefore need an internet connection. For Practical 5 and Practical 21, optional media files are described above. For GitHub Pages, rename/copy the practical HTML file to index.html in the deployment repository.

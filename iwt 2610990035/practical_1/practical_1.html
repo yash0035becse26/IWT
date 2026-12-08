@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explains browser-to-server communication with a request/response illustration and instructions for inspecting real network traffic.">
+  <meta name="author" content="Yash Raj">
+  <title>Client–Server Architecture | Practical 1</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+<header><h1>Client–Server Architecture</h1><p>Introduction to Web Technologies · Practical 1</p></header><main><section class="panel"><h2>Communication flow</h2><div class="flow"><div class="node">CLIENT<br><small>Web browser</small></div><div class="arrows">HTTP request →<br>← HTTP response</div><div class="node">SERVER<br><small>Processes request</small></div></div><ol><li>User enters a URL.</li><li>Browser sends an HTTP request.</li><li>Server processes the request.</li><li>Server returns a response and status code.</li><li>Browser displays the resource.</li></ol></section><section class="panel"><h2>Example</h2><pre>GET /index.html HTTP/1.1
+Host: example.com
+
+HTTP/1.1 200 OK
+Content-Type: text/html</pre><p>Methods: GET, POST, PUT, DELETE. Status codes: 200 OK, 301 Redirect, 404 Not Found, 500 Server Error.</p><p>To inspect real traffic: open a website, press F12, choose Network, reload, and inspect a request's Headers, Payload and Response.</p></section></main>
+<footer><p>Yash Raj · Roll No. 2610990035 · Group-14 · Practical 1</p></footer>
+</body>
+</html>

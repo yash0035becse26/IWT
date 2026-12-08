@@ -1,0 +1,32 @@
+INTRODUCTION TO WEB TECHNOLOGIES – PRACTICAL 24
+Name: Yash Raj
+Roll No.: 2610990035
+Group: Group-14
+
+TITLE: Responsive College Mini Project
+
+AIM:
+Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment.
+
+DESCRIPTION:
+Combines responsive navigation, programme cards, event information, contact form and deployment guidance.
+
+CONCEPT USED:
+HTML5, CSS3, Bootstrap, responsive design, testing and deployment
+
+TOOLS:
+VS Code, browser, Bootstrap CDN and GitHub account
+
+HOW TO USE:
+1. Open the page in a browser. 2. Resize to mobile/tablet/desktop. 3. Test the navigation and contact form. 4. Check the page with DevTools. 5. For deployment, upload index.html, style.css and assets to GitHub Pages.
+
+OUTPUT:
+A responsive college mini-project page displays programme cards, events and a contact form.
+
+FILES:
+- practical_24.html : webpage structure and content
+- style.css : external stylesheet linked from the HTML file
+- practical_24.txt : practical documentation
+
+NOTE:
+Open the HTML file in a modern browser. The CSS is stored externally in style.css. Some practicals use online image URLs or the Bootstrap CDN and therefore need an internet connection. For Practical 5 and Practical 21, optional media files are described above. For GitHub Pages, rename/copy the practical HTML file to index.html in the deployment repository.

@@ -1,0 +1,32 @@
+INTRODUCTION TO WEB TECHNOLOGIES – PRACTICAL 22
+Name: Yash Raj
+Roll No.: 2610990035
+Group: Group-14
+
+TITLE: GitHub Pages Deployment
+
+AIM:
+Deploy a tested and optimized static website on GitHub Pages by creating a repository and uploading required files.
+
+DESCRIPTION:
+Provides deployment steps for publishing a static site with GitHub Pages.
+
+CONCEPT USED:
+Git, repository, commit, Pages settings and static-site publishing
+
+TOOLS:
+GitHub account, browser and website files
+
+HOW TO USE:
+1. Create or sign in to GitHub. 2. Create a public repository named college-website. 3. Upload index.html, style.css and assets (rename this practical HTML to index.html when publishing). 4. Open Settings → Pages. 5. Choose main branch and root folder, then Save. 6. Visit the generated URL.
+
+OUTPUT:
+GitHub Pages publishes the static website and provides a public URL after successful configuration.
+
+FILES:
+- practical_22.html : webpage structure and content
+- style.css : external stylesheet linked from the HTML file
+- practical_22.txt : practical documentation
+
+NOTE:
+Open the HTML file in a modern browser. The CSS is stored externally in style.css. Some practicals use online image URLs or the Bootstrap CDN and therefore need an internet connection. For Practical 5 and Practical 21, optional media files are described above. For GitHub Pages, rename/copy the practical HTML file to index.html in the deployment repository.

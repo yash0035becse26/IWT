@@ -1,0 +1,32 @@
+INTRODUCTION TO WEB TECHNOLOGIES – PRACTICAL 23
+Name: Yash Raj
+Roll No.: 2610990035
+Group: Group-14
+
+TITLE: Website Maintenance
+
+AIM:
+Maintain a deployed website by updating content, fixing broken links, validating HTML/CSS and checking accessibility and responsive behaviour.
+
+DESCRIPTION:
+Demonstrates a maintained sample page and a checklist for updates and regression checks.
+
+CONCEPT USED:
+Content updates, link checking, validation and regression testing
+
+TOOLS:
+GitHub repository, browser, validators and Developer Tools
+
+HOW TO USE:
+1. Open the HTML file. 2. Edit the sample content and save. 3. Check all links and media. 4. Validate HTML/CSS. 5. Test keyboard navigation and multiple viewport sizes. 6. If deployed, commit and push the updated files, then recheck the live page.
+
+OUTPUT:
+A styled website maintenance webpage is displayed in the browser, demonstrating the listed HTML/CSS concepts.
+
+FILES:
+- practical_23.html : webpage structure and content
+- style.css : external stylesheet linked from the HTML file
+- practical_23.txt : practical documentation
+
+NOTE:
+Open the HTML file in a modern browser. The CSS is stored externally in style.css. Some practicals use online image URLs or the Bootstrap CDN and therefore need an internet connection. For Practical 5 and Practical 21, optional media files are described above. For GitHub Pages, rename/copy the practical HTML file to index.html in the deployment repository.

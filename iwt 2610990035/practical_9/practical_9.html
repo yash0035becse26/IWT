@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Provides a student dashboard with navigation, notices, course information and a feedback form.">
+  <meta name="author" content="Yash Raj">
+  <title>Student Portal UI | Practical 9</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+<header><h1>Student Portal UI</h1><p>Introduction to Web Technologies · Practical 9</p></header><main><nav><a href="#dash">Dashboard</a><a href="#courses">Courses</a><a href="#notices">Notices</a><a href="#feedback">Feedback</a></nav><section id="dash" class="panel"><h2>Dashboard</h2><div class="cards"><article><h3>4</h3><p>Enrolled courses</p></article><article><h3>8</h3><p>Pending tasks</p></article><article><h3>92%</h3><p>Attendance</p></article></div></section><section id="courses" class="panel"><h2>My Courses</h2><ul><li>Introduction to Web Technologies</li><li>Programming Fundamentals</li></ul></section><section id="notices" class="panel"><h2>Notices</h2><p>Practical submissions are open this week.</p></section><section id="feedback" class="panel"><h2>Feedback</h2><form id="f"><label for="msg">Your message</label><textarea id="msg" required></textarea><button>Submit</button><p id="status" role="status" aria-live="polite"></p></form></section><script>document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('status').textContent='Thank you. Feedback recorded in this demo.';e.target.reset()})</script></main>
+<footer><p>Yash Raj · Roll No. 2610990035 · Group-14 · Practical 9</p></footer>
+</body>
+</html>

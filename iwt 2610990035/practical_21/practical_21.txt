@@ -1,0 +1,32 @@
+INTRODUCTION TO WEB TECHNOLOGIES – PRACTICAL 21
+Name: Yash Raj
+Roll No.: 2610990035
+Group: Group-14
+
+TITLE: Cross-browser Testing
+
+AIM:
+Test a responsive college event webpage across browsers and screen sizes; identify compatibility issues and optimize images, CSS and media.
+
+DESCRIPTION:
+Provides a responsive event media page and a practical cross-browser/performance checklist.
+
+CONCEPT USED:
+Responsive testing, browser compatibility, image sizing and performance
+
+TOOLS:
+Chrome, Firefox, Edge/Safari, DevTools and an image optimizer
+
+HOW TO USE:
+1. Open the page in Chrome, Firefox and Edge/Safari. 2. Test desktop, tablet and mobile widths. 3. Inspect Network for large or missing resources. 4. Check image loading and layout. 5. Record differences and corrections.
+
+OUTPUT:
+A styled cross-browser testing webpage is displayed in the browser, demonstrating the listed HTML/CSS concepts.
+
+FILES:
+- practical_21.html : webpage structure and content
+- style.css : external stylesheet linked from the HTML file
+- practical_21.txt : practical documentation
+
+NOTE:
+Open the HTML file in a modern browser. The CSS is stored externally in style.css. Some practicals use online image URLs or the Bootstrap CDN and therefore need an internet connection. For Practical 5 and Practical 21, optional media files are described above. For GitHub Pages, rename/copy the practical HTML file to index.html in the deployment repository.

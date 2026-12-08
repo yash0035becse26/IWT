@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Demonstrates a maintained sample page and a checklist for updates and regression checks.">
+  <meta name="author" content="Yash Raj">
+  <title>Website Maintenance | Practical 23</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+<header><h1>Website Maintenance</h1><p>Introduction to Web Technologies · Practical 23</p></header><main><section class="panel"><h2>Latest Update</h2><p>The student help desk schedule has been updated for this semester.</p><button id="update" type="button">Show maintenance note</button><p id="note" role="status" aria-live="polite"></p></section><section class="panel"><h2>Maintenance Checklist</h2><ul><li>Review and update page content.</li><li>Open every navigation and external link.</li><li>Check missing images and files in Network.</li><li>Validate HTML and CSS.</li><li>Check keyboard access and image alt text.</li><li>Test phone, tablet and desktop widths.</li><li>Publish changes and re-test the live URL.</li></ul></section><script>document.getElementById('update').addEventListener('click',()=>document.getElementById('note').textContent='Maintenance check completed for this demonstration.')</script></main>
+<footer><p>Yash Raj · Roll No. 2610990035 · Group-14 · Practical 23</p></footer>
+</body>
+</html>
